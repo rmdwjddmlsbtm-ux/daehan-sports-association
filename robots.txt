@@ -1,0 +1,6 @@
+# 대한스포츠문화교육협회 공식 홈페이지 robots.txt (2026-12-24)
+User-agent: *
+Allow: /
+
+# 검색엔진 사이트맵
+Sitemap: https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/sitemap.xml

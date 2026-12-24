@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/assets/photos/hero_sports.jpg</image:loc>
+      <image:title>대한스포츠문화교육협회 — 파크골프를 즐기는 회원들</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/assets/photos/card_parkgolf.jpg</image:loc>
+      <image:title>파크골프 지도자 과정</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/assets/photos/card_wellness.jpg</image:loc>
+      <image:title>건강·운동관리 자격 과정</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/assets/photos/card_meditation.jpg</image:loc>
+      <image:title>명상·힐링·교육 영상관</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.xn--9d0bw1im0he2hhyf75l19jc0cz1bctlt.com/assets/photos/card_global.jpg</image:loc>
+      <image:title>국제교류·해외 지부</image:title>
+    </image:image>
+  </url>
+</urlset>
