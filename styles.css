@@ -1052,3 +1052,179 @@ html[lang="ko"] .brand-name, html[lang="zh-CN"] .brand-name, html[lang="ja"] .br
     linear-gradient(175deg, rgba(10, 36, 62, .93) 0%, rgba(12, 70, 96, .87) 55%, rgba(14, 109, 119, .84) 100%),
     url("assets/photos/card_meditation.jpg") center / cover no-repeat;
 }
+
+/* ══════════════════════════════════════════════════════════
+   온라인 강의실(LMS) · 수료증 · 강의·영상 관리 (lms.js, 2026-12-24)
+   ══════════════════════════════════════════════════════════ */
+.lms-shell { margin: 0 0 34px; padding: 26px; border-radius: 24px; background: linear-gradient(155deg, #ffffff 0%, #f2f8fd 55%, #eaf5f6 100%); border: 1px solid var(--line); box-shadow: 0 18px 44px rgba(18, 53, 91, .12); }
+.lms-intro { display: flex; justify-content: space-between; gap: 22px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; }
+.lms-intro-copy { flex: 1 1 420px; min-width: 0; }
+.lms-intro-copy .eyebrow { margin-bottom: 8px; }
+.lms-intro-copy h3 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); color: var(--navy); letter-spacing: -0.02em; }
+.lms-intro-copy p { margin-top: 8px; font-size: .95rem; color: var(--muted); max-width: 720px; }
+.lms-total { flex: 0 0 220px; background: var(--navy); color: #fff; border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 12px 26px rgba(18, 53, 91, .25); }
+.lms-total-k { font-size: .76rem; font-weight: 800; letter-spacing: .06em; color: #9fd6dc; }
+.lms-total strong { font-size: 2rem; line-height: 1; color: #ffd27a; }
+.lms-total .btn { align-self: flex-start; margin-top: 4px; }
+.lms-bar { display: block; width: 100%; height: 9px; border-radius: 999px; background: rgba(255, 255, 255, .2); overflow: hidden; }
+.lms-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #f2b84b, #ffd27a); transition: width .35s ease; }
+.lms-bar--sm { height: 5px; background: #dbe7f2; margin-top: 6px; }
+.lms-bar--sm i { background: linear-gradient(90deg, var(--teal), #5bc0c8); }
+
+.lms-courses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.lms-course-chip { text-align: left; border: 1.5px solid var(--line); background: #fff; border-radius: 14px; padding: 11px 13px; display: flex; flex-direction: column; gap: 2px; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.lms-course-chip:hover { border-color: var(--teal); transform: translateY(-1px); }
+.lms-course-chip.is-active { border-color: var(--navy); background: var(--navy); color: #fff; box-shadow: 0 10px 22px rgba(18, 53, 91, .22); }
+.lms-course-chip.is-active .lcc-meta { color: #cfe0f2; }
+.lcc-name { font-size: .86rem; font-weight: 800; line-height: 1.35; }
+.lcc-meta { font-size: .74rem; color: var(--muted); font-weight: 700; }
+
+.lms-grid { display: grid; grid-template-columns: minmax(250px, .85fr) minmax(0, 1.6fr); gap: 18px; align-items: start; }
+.lms-side { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px; box-shadow: var(--shadow); }
+.lms-side h4 { font-size: .92rem; color: var(--navy); margin-bottom: 10px; }
+.lms-list { display: flex; flex-direction: column; gap: 8px; counter-reset: none; }
+.lms-item { width: 100%; display: flex; align-items: flex-start; gap: 10px; text-align: left; border: 1px solid var(--line); background: #f9fbfd; border-radius: 12px; padding: 10px 11px; transition: border-color .15s, background .15s; }
+.lms-item:hover { border-color: var(--teal); }
+.lms-item.is-active { border-color: var(--teal); background: var(--teal-soft); }
+.lms-item.is-done .li-no { background: var(--teal); color: #fff; border-color: var(--teal); }
+.li-no { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: .76rem; font-weight: 800; border: 1px solid var(--line); background: #fff; color: var(--navy); }
+.li-body { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.li-body strong { font-size: .84rem; color: var(--navy); line-height: 1.4; }
+.li-body small { font-size: .72rem; color: var(--muted); }
+.lms-empty { font-size: .85rem; color: var(--muted); padding: 8px 0; }
+
+.lms-main { min-width: 0; }
+.lms-player { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: var(--shadow); }
+.lms-player-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.lms-player-head h4 { font-size: 1.14rem; color: var(--navy); margin-top: 6px; line-height: 1.35; }
+.lms-tag { display: inline-block; font-size: .72rem; font-weight: 800; color: var(--teal); background: var(--teal-soft); border-radius: 999px; padding: 3px 10px; }
+.lms-meta { margin-top: 4px; font-size: .82rem; color: var(--muted); }
+.lms-meta b { color: var(--navy); }
+.lms-pill { display: inline-flex; align-items: center; font-size: .74rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: #eef2f7; color: #4a5a6c; white-space: nowrap; }
+.lms-pill.is-done { background: var(--teal-soft); color: #0b6a72; }
+.lms-course-pct { margin: 12px 0; display: flex; flex-direction: column; gap: 5px; font-size: .8rem; color: var(--muted); }
+.lms-course-pct b { color: var(--teal); }
+.lms-course-pct .lms-bar { background: #e3edf5; }
+.lms-player-video { position: relative; aspect-ratio: 16 / 9; background: #0b243f; border-radius: 14px; overflow: hidden; }
+.lms-player-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lms-player-slide { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; border-radius: 14px; padding: 30px 20px; background: linear-gradient(140deg, #0b243f 0%, #153a63 55%, #0e7c86 130%); color: #fff; }
+.lms-player-slide .lps-kicker { font-size: .72rem; font-weight: 800; letter-spacing: .08em; color: #ffd27a; border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; padding: 4px 11px; }
+.lms-player-slide strong { font-size: 1.1rem; line-height: 1.4; }
+.lms-player-slide p { font-size: .88rem; color: #d6e5f4; max-width: 560px; }
+.lms-player-slide .btn { border-color: rgba(255, 255, 255, .6); color: #fff; background: rgba(255, 255, 255, .1); }
+.lms-player-slide .btn:hover { background: #fff; color: var(--navy); }
+.lms-material { margin-top: 12px; border: 1px dashed #bdd3e5; border-radius: 12px; padding: 10px 14px; background: #f7fbfe; }
+.lms-material summary { cursor: pointer; font-size: .86rem; font-weight: 800; color: var(--navy); }
+.lms-material p { margin-top: 8px; font-size: .86rem; color: #33465a; line-height: 1.65; }
+.lms-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.lms-actions .btn { padding: 10px 16px; font-size: .86rem; }
+.lms-hint { font-size: .78rem; color: var(--muted); line-height: 1.55; }
+.lms-err { font-size: .8rem; color: #b42318; font-weight: 700; }
+
+.lms-certs { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 20px; }
+.lms-certs-head h4 { font-size: 1.02rem; color: var(--navy); }
+.lms-cert-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.lms-cert-card { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: #fff; display: flex; flex-direction: column; gap: 6px; }
+.lms-cert-card strong { font-size: .8rem; color: var(--navy); line-height: 1.4; }
+.lms-cert-card.is-ready { border-color: #e6bf6d; background: var(--gold-soft); }
+.lms-cert-card .btn { margin-top: auto; align-self: flex-start; padding: 7px 12px; font-size: .8rem; }
+.lms-cert-card--all strong { color: #0b5f67; }
+.lms-saved { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+.lms-saved h4 { font-size: .88rem; color: var(--navy); margin-bottom: 2px; }
+.lms-saved-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: .8rem; }
+
+/* 모달 공통 (수료증 · 강의 관리) */
+.lms-modal { position: fixed; inset: 0; z-index: 300; display: flex; align-items: flex-start; justify-content: center; padding: 20px 14px; overflow-y: auto; }
+.lms-modal[hidden] { display: none; }
+.lms-modal-backdrop { position: fixed; inset: 0; background: rgba(7, 25, 45, .66); backdrop-filter: blur(3px); }
+.lms-modal-panel { position: relative; z-index: 1; width: min(100%, 820px); background: #fff; border-radius: 22px; box-shadow: 0 30px 70px rgba(0, 0, 0, .35); display: flex; flex-direction: column; max-height: calc(100vh - 40px); overflow: hidden; margin: auto 0; }
+.lms-modal-panel--cert { width: min(100%, 840px); }
+.lms-modal-panel--admin { width: min(100%, 1060px); }
+.lms-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+.lms-modal-head h3 { font-size: 1.04rem; color: var(--navy); }
+.lms-modal-x { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); font-size: 1rem; flex: 0 0 auto; }
+.lms-modal-body { padding: 18px 20px; overflow-y: auto; }
+.lms-modal-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px 20px; border-top: 1px solid var(--line); background: #f8fbfd; }
+.lms-modal-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.lms-modal-actions .btn { padding: 10px 16px; font-size: .86rem; }
+body.lms-modal-open { overflow: hidden; }
+.lms-cert-form { display: flex; flex-direction: column; gap: 10px; }
+.lms-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.lms-field > label { font-size: .82rem; font-weight: 800; color: var(--navy); }
+.lms-field input, .lms-field select { width: 100%; min-height: 42px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: #fff; color: var(--text); }
+.lms-check { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--navy); }
+.lms-toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 20px); background: var(--navy); color: #fff; padding: 11px 18px; border-radius: 999px; font-size: .86rem; font-weight: 700; box-shadow: 0 16px 34px rgba(0, 0, 0, .3); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 400; max-width: calc(100% - 28px); text-align: center; }
+.lms-toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+/* 수료증 A4 서식 */
+.lms-cert-sheet { width: 100%; max-width: 720px; margin: 0 auto; background: #fffdf8; padding: 14px; }
+.lcs-frame { border: 3px double var(--navy); border-radius: 6px; padding: 34px 34px 26px; position: relative; background: linear-gradient(180deg, #ffffff 0%, #fffdf7 100%); text-align: center; }
+.lcs-frame::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(200, 145, 44, .55); border-radius: 3px; pointer-events: none; }
+.lcs-org { font-size: 1.02rem; font-weight: 800; color: var(--navy); letter-spacing: .04em; }
+.lcs-org-en { font-size: .62rem; letter-spacing: .16em; color: #8a6216; margin-top: 3px; }
+.lcs-title { font-size: 2.2rem; letter-spacing: .34em; color: var(--navy); margin: 20px 0 4px; font-weight: 800; }
+.lcs-sub { font-size: .68rem; letter-spacing: .2em; color: var(--teal); font-weight: 800; }
+.lcs-body { margin: 22px auto 18px; max-width: 560px; font-size: .98rem; line-height: 1.9; color: #1f2a37; }
+.lcs-body strong { color: var(--navy); }
+.lcs-table { width: 100%; border-collapse: collapse; margin: 0 auto 18px; font-size: .86rem; text-align: left; }
+.lcs-table th { width: 92px; color: var(--muted); font-weight: 700; padding: 8px 6px; border-bottom: 1px solid #dde6ef; white-space: nowrap; background: transparent; }
+.lcs-table td { padding: 8px 10px; border-bottom: 1px solid #dde6ef; color: var(--text); }
+.lcs-table td strong { color: var(--navy); font-size: 1rem; }
+.lcs-sign { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 8px 0 14px; font-size: .86rem; color: var(--navy); font-weight: 800; }
+.lcs-sign em { font-style: normal; font-size: .74rem; color: var(--muted); font-weight: 700; }
+.lcs-disc { text-align: left; font-size: .7rem; line-height: 1.6; color: #5b6b7c; border-top: 1px dashed #d9c9a6; padding-top: 10px; margin-top: 4px; }
+
+/* 강의·영상 관리(관리자) */
+.lms-admin-demo { text-align: center; padding: 24px 10px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lms-admin-demo p { font-size: .92rem; color: #33465a; max-width: 600px; }
+.lms-admin-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; margin: 12px 0 18px; }
+.lms-admin-table { width: 100%; border-collapse: collapse; min-width: 860px; font-size: .8rem; }
+.lms-admin-table th, .lms-admin-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.lms-admin-table thead th { background: #f1f6fb; color: var(--navy); font-size: .76rem; white-space: nowrap; }
+.lms-admin-table tbody tr:last-child td { border-bottom: 0; }
+.lms-admin-acts { white-space: nowrap; }
+.lms-admin-acts .btn { margin-right: 2px; }
+.lms-admin-form { border: 1px solid var(--line); border-radius: 16px; padding: 16px; background: #f8fbfd; }
+.lms-admin-form h4 { font-size: .92rem; color: var(--navy); margin-bottom: 10px; }
+.lms-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.lms-field--wide { grid-column: 1 / -1; }
+.lms-hint.is-ok { color: var(--teal); font-weight: 700; }
+.lms-hint.is-err { color: #b42318; font-weight: 700; }
+
+@media (max-width: 1000px) {
+  .lms-grid { grid-template-columns: 1fr; }
+  .lms-courses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lms-cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .lms-shell { padding: 16px 13px; border-radius: 18px; }
+  .lms-total { flex: 1 1 100%; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .lms-total .lms-bar { flex: 1 1 100%; order: 9; }
+  .lms-courses { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .lms-cert-grid { grid-template-columns: 1fr; }
+  .lms-form-grid { grid-template-columns: 1fr; }
+  .lms-player { padding: 14px 12px; }
+  .lms-modal { padding: 10px 8px; }
+  .lms-modal-body { padding: 14px 13px; }
+  .lcs-frame { padding: 22px 14px 18px; }
+  .lcs-title { font-size: 1.7rem; letter-spacing: .26em; margin-top: 14px; }
+  .lcs-body { font-size: .88rem; margin: 14px auto 12px; }
+  .lcs-table { font-size: .78rem; }
+  .lcs-table th { width: 68px; }
+}
+
+/* 수료증 인쇄(PDF 저장): A4 한 장에 수료증만 */
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body.lms-cert-print * { visibility: hidden !important; }
+  body.lms-cert-print #lmsCertModal, body.lms-cert-print #lmsCertModal * { visibility: visible !important; }
+  body.lms-cert-print #lmsCertModal { position: absolute; inset: 0; padding: 0; overflow: visible; display: block; }
+  body.lms-cert-print .lms-modal-backdrop,
+  body.lms-cert-print .lms-modal-head,
+  body.lms-cert-print .lms-modal-foot,
+  body.lms-cert-print .no-print { display: none !important; }
+  body.lms-cert-print .lms-modal-panel { width: 100%; max-width: none; max-height: none; box-shadow: none; border-radius: 0; overflow: visible; }
+  body.lms-cert-print .lms-modal-body { padding: 0; overflow: visible; }
+  body.lms-cert-print .lms-cert-sheet { max-width: none; padding: 0; background: #fff; }
+  body.lms-cert-print .lcs-frame { min-height: 262mm; display: flex; flex-direction: column; justify-content: center; border: 3px double #12355b !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

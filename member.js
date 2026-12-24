@@ -345,7 +345,7 @@
       '<select id="memAdType"><option value="">' + esc(T("mem.ad.allTypes", "전체 유형")) + "</option>" + TYPES.map(function (t) { return '<option value="' + t.key + '"' + (modalState.adminFilter.type === t.key ? " selected" : "") + ">" + esc(T(t.nameKey, t.ko)) + "</option>"; }).join("") + "</select>" +
       "</div>" +
       '<div class="mem-ad-list" id="memAdList"></div>' +
-      '<div class="mem-welcome-actions"><button type="button" class="btn btn-outline" data-mem-logout-admin id="memAdExit">' + esc(T("mem.ad.exit", "데모 관리자 모드 닫기")) + '</button><button type="button" class="btn btn-primary" data-mem-close>' + esc(T("mem.close", "닫기")) + "</button></div>" +
+      '<div class="mem-welcome-actions"><button type="button" class="btn btn-outline" id="memAdLms">' + esc(T("mem.ad.lms", "🎓 강의·영상 관리")) + '</button><button type="button" class="btn btn-outline" data-mem-logout-admin id="memAdExit">' + esc(T("mem.ad.exit", "데모 관리자 모드 닫기")) + '</button><button type="button" class="btn btn-primary" data-mem-close>' + esc(T("mem.close", "닫기")) + "</button></div>" +
       "</div>";
     paintAdminList();
 
@@ -362,6 +362,8 @@
     });
     var exit = $("#memAdExit");
     if (exit) exit.addEventListener("click", function () { try { sessionStorage.removeItem(K_ADMIN); } catch (e) {} renderModal(); });
+    var lmsBtn = $("#memAdLms");
+    if (lmsBtn) lmsBtn.addEventListener("click", function () { closeModal(); if (window.DSE_LMS) window.DSE_LMS.openAdmin(); });
   }
 
   function paintAdminList() {
