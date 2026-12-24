@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="대한스포츠문화교육협회 로고">
+  <defs>
+    <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12355b"/>
+      <stop offset="1" stop-color="#0e7c86"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#lg1)"/>
+  <path d="M14 42c6-14 16-22 36-24" fill="none" stroke="#f2b84b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M14 48c8-12 18-18 36-19" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 34c5-9 12-15 22-18" fill="none" stroke="#7fd3d9" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="41" cy="22" r="5" fill="#ffffff"/>
+  <path d="M41 28v12" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M34 34l7 5 7-6" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

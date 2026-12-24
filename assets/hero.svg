@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="스포츠·문화·교육을 상징하는 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12355b"/>
+      <stop offset="0.6" stop-color="#1f5fab"/>
+      <stop offset="1" stop-color="#0e7c86"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2b84b"/>
+      <stop offset="1" stop-color="#ffd98a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="600" height="480" rx="36" fill="url(#bg)"/>
+  <circle cx="470" cy="96" r="140" fill="#ffffff" fill-opacity=".06"/>
+  <circle cx="470" cy="96" r="92" fill="#ffffff" fill-opacity=".07"/>
+  <circle cx="110" cy="430" r="170" fill="#ffffff" fill-opacity=".05"/>
+  <path d="M40 360c80-70 150-100 260-115s170-40 260-95" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round" stroke-opacity=".9"/>
+  <path d="M40 402c96-64 180-92 300-104 70-8 140-26 220-62" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity=".45"/>
+  <!-- sports figure -->
+  <g transform="translate(150 150)">
+    <circle cx="0" cy="0" r="24" fill="#ffffff"/>
+    <path d="M0 28v74" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-2 48l-44-26M2 48l46-30" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-4 102l-32 58M4 102l34 58" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <!-- culture figure (book) -->
+  <g transform="translate(320 170)">
+    <circle cx="0" cy="0" r="22" fill="#9be3e6"/>
+    <path d="M0 26v66" stroke="#9be3e6" stroke-width="17" stroke-linecap="round"/>
+    <path d="M-10 48c-18-12-42-12-58-4v50c16-8 40-8 58 4 18-12 42-12 58-4V44c-16-8-40-8-58 4z" fill="#ffffff" fill-opacity=".92"/>
+    <path d="M-2 48v50" stroke="#12355b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-4 100l-24 54M4 100l24 54" stroke="#9be3e6" stroke-width="15" stroke-linecap="round"/>
+  </g>
+  <!-- education figure (cap) -->
+  <g transform="translate(470 250)">
+    <circle cx="0" cy="0" r="20" fill="#ffd98a"/>
+    <path d="M-34-8l34-16 34 16-34 16z" fill="#12355b"/>
+    <path d="M20-2v18" stroke="#12355b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 24v52" stroke="#ffd98a" stroke-width="15" stroke-linecap="round"/>
+    <path d="M-2 40l-34 22M2 40l34 22" stroke="#ffd98a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M-2 78l-24 48M2 78l24 48" stroke="#ffd98a" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>
