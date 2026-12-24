@@ -37,6 +37,7 @@
             <li><a href="#branch" data-i18n="nav.branch">지부모집</a></li>
             <li><a href="#media" data-i18n="nav.media">명상·영상</a></li>
             <li><a href="#contact" data-i18n="nav.contact">문의</a></li>
+            <li class="nav-auth-li" id="navAuthLi"></li>
             <li><a class="nav-cta" href="tel:01084315550">☎ 010-8431-5550</a></li>
           </ul>
           <div class="nav-lang" id="navLang" role="group" aria-label="언어 선택" data-i18n-aria="lang.group"></div>
@@ -49,6 +50,7 @@
           </button>
           <ul class="lang-menu" id="langMenu" role="listbox" aria-label="언어 선택" data-i18n-aria="lang.button"></ul>
         </div>
+        <div class="header-auth" id="headerAuth" aria-live="polite"></div>
         <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" data-i18n-aria="nav.toggle" aria-controls="siteNav" aria-expanded="false"><span></span></button>
       </div>
     </div>
@@ -645,8 +647,70 @@
       </div>
     </section>
 
+    <!-- 회원가입 · 회원등급 -->
+    <section class="section section--alt" id="members">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="mem.eyebrow">MEMBERSHIP</span>
+          <h2 data-i18n="mem.h2">회원가입 · 회원등급 안내</h2>
+          <p data-i18n="mem.p">회원으로 가입하시면 가입 유형과 활동에 따라 5단계 회원등급으로 안내합니다. 등급별 혜택을 확인하고, 원하시는 등급을 신청해 보세요.</p>
+        </div>
+        <div class="mem-banner" role="note">
+          <span class="mem-banner-ico" aria-hidden="true">ℹ</span>
+          <div>
+            <strong data-i18n="mem.demo.t">미리보기(프로토타입) 안내</strong>
+            <p data-i18n="mem.demo.p">현재 회원 정보는 이 브라우저(localStorage)에만 저장되며, 실제 서버 DB · 본인인증 · 소셜 로그인 연동 전입니다. 비밀번호는 해시로만 보관하고 화면에는 휴대폰·이메일을 가려 표시합니다.</p>
+          </div>
+        </div>
+        <div class="mem-actions">
+          <button type="button" class="btn btn-primary" id="memJoinBtn" data-i18n="mem.join">회원가입</button>
+          <button type="button" class="btn btn-outline" id="memLoginBtn" data-i18n="mem.login">로그인</button>
+          <button type="button" class="btn btn-ghost" id="memAdminBtn" data-i18n="mem.admin">관리자(데모) 회원관리</button>
+        </div>
+        <div class="mem-table-wrap">
+          <table class="mem-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="mem.th.grade">회원등급</th>
+                <th scope="col" data-i18n="mem.th.cond">가입 · 승급 조건</th>
+                <th scope="col" data-i18n="mem.th.benefit">주요 혜택</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="grade-badge grade-g1" data-i18n="mem.g1">일반회원</span><small>Level 1</small></th>
+                <td data-i18n="mem.g1.c">무료 가입 즉시</td>
+                <td data-i18n="mem.g1.b">공지·자료실 열람, 명상 호흡 가이드 이용</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="grade-badge grade-g2" data-i18n="mem.g2">준회원</span><small>Level 2</small></th>
+                <td data-i18n="mem.g2.c">수강·자격회원 가입 또는 강사·지도자·지부 신청 시</td>
+                <td data-i18n="mem.g2.b">무료 강좌·행사 신청, 기본 교육 수강</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="grade-badge grade-g3" data-i18n="mem.g3">정회원</span><small>Level 3</small></th>
+                <td data-i18n="mem.g3.c">자격과정 수강·자격 취득 확인 후 관리자 승인</td>
+                <td data-i18n="mem.g3.b">자격과정 할인, 전체 자료실 열람, 교육 이수증 발급</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="grade-badge grade-g4" data-i18n="mem.g4">강사·지도자</span><small>Level 4</small></th>
+                <td data-i18n="mem.g4.c">강사·지도자 유형 신청 후 관리자 승인</td>
+                <td data-i18n="mem.g4.b">지부 개설 신청, 교육 프로그램 등록 요청, 방송 송출 활용</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="grade-badge grade-g5" data-i18n="mem.g5">지부·임원(관리자)</span><small>Level 5</small></th>
+                <td data-i18n="mem.g5.c">지부·단체 가입 또는 관리자 지정·승인</td>
+                <td data-i18n="mem.g5.b">회원 목록·등급 승인·변경, 지부 운영 관리</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mem-note" data-i18n="mem.note">※ 상위 등급은 마이페이지에서 심사를 요청할 수 있으며, 관리자(데모) 회원관리에서 등급 승인·변경 현황을 확인할 수 있습니다.</p>
+      </div>
+    </section>
+
     <!-- 명상·힐링·교육 영상관 -->
-    <section class="section section--alt" id="media">
+    <section class="section" id="media">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow" data-i18n="media.eyebrow">MEDITATION &amp; MEDIA</span>
@@ -846,7 +910,7 @@
     </section>
 
     <!-- 문의 -->
-    <section class="section" id="contact">
+    <section class="section section--alt" id="contact">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow" data-i18n="contact.eyebrow">CONTACT</span>
@@ -911,6 +975,7 @@
             <li><a href="#global" data-i18n="ft.l8">국제교류·교원 교환</a></li>
             <li><a href="#resources" data-i18n="ft.l9">자료실(필수 서류·주의사항·교육 교재)</a></li>
             <li><a href="#support" data-i18n="ft.l10">후원·협력하기</a></li>
+            <li><a href="#members" data-i18n="ft.l11">회원가입·회원등급</a></li>
             <li><a href="#media" data-i18n="ft.l5">명상·힐링·교육 영상관</a></li>
             <li><a href="#contact" data-i18n="ft.l6">문의</a></li>
             <li><a href="https://www.pqi.or.kr" target="_blank" rel="noopener" data-i18n="ft.l7">민간자격정보서비스(pqi.or.kr)</a></li>
@@ -1007,7 +1072,21 @@
     </div>
   </div>
 
+  <!-- 회원가입 · 로그인 · 마이페이지 · 관리자(데모) 공용 모달 -->
+  <div class="res-modal mem-modal" id="memModal" role="dialog" aria-modal="true" aria-labelledby="memModalTitle" hidden>
+    <div class="res-modal-backdrop" id="memModalBackdrop" data-mem-close></div>
+    <div class="res-modal-panel mem-modal-panel" role="document">
+      <div class="res-modal-head">
+        <h2 id="memModalTitle">회원가입 · 로그인</h2>
+        <button type="button" class="res-modal-x" data-mem-close aria-label="닫기" data-i18n-aria="modal.close">✕</button>
+      </div>
+      <div class="res-modal-body" id="memModalBody"></div>
+      <div class="res-modal-foot" id="memModalFoot"></div>
+    </div>
+  </div>
+
   <script src="i18n.js"></script>
   <script src="script.js"></script>
+  <script src="member.js"></script>
 </body>
 </html>
