@@ -921,3 +921,134 @@ body.mem-modal-open { overflow: hidden; }
   .mem-table { min-width: 560px; }
   .mem-table th, .mem-table td { padding: 11px 12px; font-size: .86rem; }
 }
+
+/* ══════════════════════════════════════════════════════════
+   비주얼 개편 (2026-12-24) — 고화질 실사 사진 히어로 · 프로그램 갤러리
+   ══════════════════════════════════════════════════════════ */
+
+/* ── 헤더 브랜드명 한 줄 고정 (PC 1440px) ── */
+.brand { flex: 0 0 auto; }
+.brand-sub { white-space: nowrap; }
+html[lang="ko"] .brand-name, html[lang="zh-CN"] .brand-name, html[lang="ja"] .brand-name { white-space: nowrap; letter-spacing: -0.02em; }
+@media (max-width: 1260px) {
+  .brand-name { font-size: 0.92rem; }
+  .brand-sub { font-size: 0.68rem; }
+  .site-nav a { padding: 9px 8px; font-size: 0.88rem; }
+  .nav-cta { padding: 8px 11px !important; font-size: 0.85rem; }
+  .lang-toggle { padding: 0 9px; }
+}
+@media (max-width: 1080px) {
+  .brand-sub { display: none; }
+  .brand-logo { width: 36px; height: 36px; }
+  .site-nav a { padding: 8px 6px; font-size: 0.84rem; }
+  .header-auth .auth-link, .header-auth .auth-join { padding: 7px 9px; font-size: 0.78rem; }
+}
+
+/* ── 히어로: 풀와이드 사진 + 그라데이션 오버레이 ── */
+.hero { background: #0b243f; padding: 96px 0 86px; }
+.hero::after { display: none; }
+.hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    linear-gradient(100deg, rgba(7, 25, 45, .95) 0%, rgba(9, 32, 56, .84) 40%, rgba(9, 38, 62, .46) 72%, rgba(9, 38, 62, .28) 100%),
+    linear-gradient(180deg, rgba(7, 25, 45, .35) 0%, rgba(7, 25, 45, 0) 32%, rgba(7, 25, 45, .42) 100%);
+}
+.hero > .wrap { position: relative; z-index: 2; }
+.hero-badge { background: rgba(255, 255, 255, .13); border-color: rgba(255, 255, 255, .30); color: #fff; backdrop-filter: blur(8px); box-shadow: none; }
+.hero-badge i { background: #f2b84b; }
+.hero h1 { color: #fff; text-shadow: 0 6px 30px rgba(0, 0, 0, .28); }
+.hero h1 .accent { color: #ffd27a; }
+.hero-lead { color: #e3eef9; }
+.hero .btn-primary { background: linear-gradient(135deg, #e0a53a, var(--gold)); box-shadow: 0 10px 26px rgba(200, 145, 44, .40); color: #fff; }
+.hero .btn-primary:hover { background: linear-gradient(135deg, #f0b54a, #d29a30); }
+.hero .btn-outline { border-color: rgba(255, 255, 255, .72); color: #fff; background: rgba(255, 255, 255, .08); backdrop-filter: blur(6px); }
+.hero .btn-outline:hover { background: #fff; color: var(--navy); border-color: #fff; }
+.stat { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .24); backdrop-filter: blur(10px); box-shadow: 0 8px 22px rgba(0, 0, 0, .18); }
+.stat strong { color: #fff; }
+.stat span { color: #d6e5f4; }
+
+.hero-visual { display: flex; justify-content: flex-end; }
+.hero-glass {
+  width: min(100%, 340px); padding: 26px 26px 22px; border-radius: 24px;
+  background: linear-gradient(150deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .07));
+  border: 1px solid rgba(255, 255, 255, .32); backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, .32); color: #fff;
+}
+.hero-glass-kicker { display: block; font-size: .7rem; font-weight: 800; letter-spacing: .14em; color: #ffd27a; margin-bottom: 10px; }
+.hero-glass strong { display: block; font-size: 1.7rem; line-height: 1.25; letter-spacing: -0.02em; }
+.hero-glass-sub { display: block; margin-top: 6px; font-size: .82rem; color: #d6e5f4; }
+.hero-glass-list { margin-top: 18px; display: grid; gap: 10px; }
+.hero-glass-list li { display: flex; align-items: baseline; gap: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(255, 255, 255, .10); border: 1px solid rgba(255, 255, 255, .16); }
+.hero-glass-list b { font-size: 1.1rem; color: #ffd27a; min-width: 46px; }
+.hero-glass-list span { font-size: .82rem; color: #e7f0f9; }
+
+/* ── 대표 프로그램 비주얼 갤러리 (다크 쇼케이스) ── */
+.section--showcase {
+  background:
+    radial-gradient(90% 70% at 12% 0%, rgba(14, 124, 134, .40) 0%, rgba(14, 124, 134, 0) 60%),
+    radial-gradient(70% 60% at 100% 100%, rgba(200, 145, 44, .30) 0%, rgba(200, 145, 44, 0) 60%),
+    linear-gradient(160deg, #0b243f 0%, #102f52 55%, #0a223c 100%);
+  color: #fff; border-top: 0; border-bottom: 0;
+}
+.section--showcase .section-head h2 { color: #fff; }
+.section--showcase .section-head p { color: #cfe0f2; }
+.eyebrow--on-dark { background: rgba(255, 255, 255, .14); color: #ffd27a; border: 1px solid rgba(255, 255, 255, .22); }
+.photo-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.photo-card {
+  display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; text-decoration: none; color: #fff;
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .25);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.photo-card:hover, .photo-card:focus-visible { transform: translateY(-6px); border-color: rgba(255, 210, 122, .65); box-shadow: 0 26px 54px rgba(0, 0, 0, .36); }
+.photo-card-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #0d2c4b; }
+.photo-card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.photo-card:hover .photo-card-media img, .photo-card:focus-visible .photo-card-media img { transform: scale(1.08); }
+.photo-card-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 25, 45, 0) 45%, rgba(7, 25, 45, .74) 100%); }
+.photo-card-tag {
+  position: absolute; left: 14px; top: 14px; z-index: 1; font-size: .74rem; font-weight: 800;
+  padding: 5px 11px; border-radius: 999px; background: rgba(7, 25, 45, .62);
+  border: 1px solid rgba(255, 255, 255, .30); color: #ffd27a; backdrop-filter: blur(6px); letter-spacing: .02em;
+}
+.photo-card-body { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.photo-card-body h3 { font-size: 1.04rem; color: #fff; line-height: 1.35; }
+.photo-card-body p { font-size: .85rem; color: #c9dcee; line-height: 1.6; }
+.photo-card-more { margin-top: auto; padding-top: 6px; font-size: .82rem; font-weight: 800; color: #ffd27a; }
+@media (max-width: 1000px) { .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .photo-gallery { grid-template-columns: 1fr; }
+  .hero { padding: 54px 0 48px; }
+  .hero::before { background: linear-gradient(180deg, rgba(7, 25, 45, .92) 0%, rgba(9, 32, 56, .80) 55%, rgba(9, 38, 62, .60) 100%); }
+  .hero-visual { display: none; }
+  .photo-card-body { padding: 16px 16px 18px; }
+}
+
+/* ── 국제교류 배너 사진 ── */
+.intl-banner { position: relative; border-radius: 22px; overflow: hidden; margin-bottom: 22px; box-shadow: 0 18px 42px rgba(18, 53, 91, .2); background: #0b243f; }
+.intl-banner img { width: 100%; height: 280px; object-fit: cover; object-position: center 45%; }
+.intl-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 28, 49, .92) 0%, rgba(8, 28, 49, .64) 45%, rgba(8, 28, 49, .12) 100%); }
+.intl-banner-body { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 28px 34px; color: #fff; max-width: 580px; }
+.intl-banner-kicker { font-size: .72rem; font-weight: 800; letter-spacing: .14em; color: #ffd27a; }
+.intl-banner-body strong { font-size: clamp(1.15rem, 2.4vw, 1.6rem); line-height: 1.3; }
+.intl-banner-body span:last-child { font-size: .88rem; color: #d6e5f4; }
+@media (max-width: 560px) {
+  .intl-banner img { height: 230px; }
+  .intl-banner-body { padding: 20px 18px; }
+  .intl-banner::after { background: linear-gradient(180deg, rgba(8, 28, 49, .78) 0%, rgba(8, 28, 49, .86) 100%); }
+}
+
+/* ── 명상 섹션 배경 사진 (영상관 대기 화면 · 4-4-4 호흡 패널) ── */
+.theater-screen {
+  background:
+    linear-gradient(110deg, rgba(7, 25, 45, .90) 0%, rgba(9, 32, 56, .66) 55%, rgba(9, 32, 56, .38) 100%),
+    url("assets/photos/card_meditation.jpg") center / cover no-repeat,
+    radial-gradient(120% 120% at 18% 8%, #1a4f7c 0%, #0c2a48 52%, #081c31 100%);
+}
+.theater-placeholder h3, .theater-placeholder p { text-shadow: 0 2px 14px rgba(0, 0, 0, .45); }
+.meditation-panel {
+  background:
+    linear-gradient(175deg, rgba(10, 36, 62, .93) 0%, rgba(12, 70, 96, .87) 55%, rgba(14, 109, 119, .84) 100%),
+    url("assets/photos/card_meditation.jpg") center / cover no-repeat;
+}
