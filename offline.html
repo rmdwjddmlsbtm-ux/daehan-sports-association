@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12355b">
+<meta name="robots" content="noindex">
+<title>오프라인 상태 | 대한스포츠문화교육협회</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px 18px calc(24px + env(safe-area-inset-bottom));
+    background:linear-gradient(160deg,#12355b 0%,#0f5f78 55%,#0e7c86 100%);
+    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
+    color:#1b2533;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  .card{width:min(440px,100%);background:#fff;border-radius:20px;padding:34px 26px 28px;text-align:center;
+    box-shadow:0 30px 70px -24px rgba(6,18,36,.65)}
+  .mark{width:78px;height:78px;margin:0 auto 18px;display:block;border-radius:20px;
+    box-shadow:0 14px 28px -14px rgba(14,124,134,.7)}
+  .off-ico{display:inline-flex;align-items:center;gap:6px;margin:0 auto 10px;padding:5px 12px;border-radius:999px;
+    background:#e6f5f6;color:#0b6570;font-size:12.5px;font-weight:700}
+  h1{margin:0 0 10px;font-size:22px;line-height:1.35;letter-spacing:-.02em;color:#12355b}
+  p{margin:0 0 6px;font-size:14.5px;line-height:1.65;color:#44546a}
+  .small{font-size:12.5px;color:#6d7a8a;margin-top:14px}
+  .actions{display:flex;flex-direction:column;gap:8px;margin-top:22px}
+  button.retry{appearance:none;border:0;border-radius:12px;padding:14px 18px;font:800 15.5px/1.2 inherit;
+    background:linear-gradient(140deg,#12355b,#0e7c86);color:#fff;cursor:pointer;box-shadow:0 12px 22px -14px rgba(14,124,134,.9)}
+  button.retry:active{transform:translateY(1px)}
+  a.home{display:block;border-radius:12px;padding:13px 18px;font-weight:700;font-size:14px;text-decoration:none;
+    color:#12355b;background:#f1f5f9;border:1px solid #dbe3ec}
+  .brand{margin-top:20px;font-size:12px;font-weight:700;color:#94a3b8;letter-spacing:.02em}
+</style>
+</head>
+<body>
+  <main class="card" role="main">
+    <img class="mark" src="assets/logo.svg" alt="대한스포츠문화교육협회 로고" width="78" height="78">
+    <div class="off-ico"><span aria-hidden="true">📡</span> 인터넷 연결이 끊겼어요</div>
+    <h1>지금 오프라인 상태입니다</h1>
+    <p>와이파이나 모바일 데이터 연결을 확인한 뒤<br>아래 <strong>다시 시도</strong> 버튼을 눌러 주세요.</p>
+    <p class="small">연결이 복구되면 자동으로 다시 불러옵니다. 이미 방문해 저장된 화면은 오프라인에서도 열립니다.</p>
+    <div class="actions">
+      <button class="retry" type="button" id="retryBtn">🔄 다시 시도</button>
+      <a class="home" href="./">대한스포츠문화교육협회 홈으로</a>
+    </div>
+    <div class="brand">대한스포츠문화교육협회 · 대한스포츠문화교육협회.com</div>
+  </main>
+<script>
+  var retry = function () { window.location.reload(); };
+  document.getElementById('retryBtn').addEventListener('click', retry);
+  window.addEventListener('online', function () { window.location.reload(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "id": "./",
+  "name": "대한스포츠문화교육협회",
+  "short_name": "대한스포츠협회",
+  "description": "대한스포츠문화교육협회 — 등록 민간자격 15종 안내, 전국·해외 지부 모집, 명상·힐링·교육 콘텐츠, 온라인 교육(LMS), 회원 서비스.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#12355b",
+  "background_color": "#ffffff",
+  "categories": [
+    "education",
+    "sports",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "등록 민간자격 15종",
+      "short_name": "민간자격",
+      "url": "./#qual"
+    },
+    {
+      "name": "전국·해외 지부 모집",
+      "short_name": "지부 모집",
+      "url": "./#branch"
+    },
+    {
+      "name": "회원가입·로그인",
+      "short_name": "회원",
+      "url": "./#members"
+    },
+    {
+      "name": "문의",
+      "short_name": "문의",
+      "url": "./#contact"
+    }
+  ]
+}
