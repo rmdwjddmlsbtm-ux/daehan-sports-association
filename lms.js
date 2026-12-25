@@ -282,6 +282,8 @@
         summary: "퍼팅·어프로치·티샷의 기본 동작과 초보자를 지도할 때 흔한 실수를 다룹니다.", material: "교재 메모: 스윙은 어깨 회전으로, 머리는 공 뒤에 고정합니다.", materialUrl: "", on: true },
       { id: "L-c1-4", course: "c1", order: 4, title: "안전관리와 현장 지도 실습", instructor: "협회 교육위원", duration: "14분", url: "",
         summary: "구장 안전 수칙, 응급상황 대처, 수업 진행과 역할 분담을 배웁니다.", material: "교재 메모: 스윙 전 주변 확인 · 물·모자 준비 · 무리한 동작 금지.", materialUrl: "", on: true },
+      { id: "L-c1-5", course: "c1", order: 5, title: "파크골프 1분 꿀팁·규정 9회차 — 공 찾는 시간은 3분! 예비공 없으면 실격", instructor: "조영덕 (파크골프지도사·심판 1급)", duration: "1분", url: "https://youtube.com/shorts/Lnrw8yaZviw",
+        summary: "공 찾는 시간 3분, 예비공이 없어 경기 진행이 안 되면 경기 실격 — 제23조(분실 또는 OB의 공)를 조영덕·조하늘 대화로 정리합니다.", material: "교재 메모: 분실구 2벌타 · 분실 추정 지점 2클럽 이내 예비공 · 3분 이상 지연도 2벌타(부칙 14).", materialUrl: "https://news.w-love.co.kr/news/460/", on: true },
       { id: "L-c2-1", course: "c2", order: 1, title: "시니어 신체 특성과 운동 원칙", instructor: "협회 교육위원", duration: "15분", url: "",
         summary: "고령자의 근력·관절·균형 특성을 이해하고 강도와 속도를 조절하는 원칙을 배웁니다.", material: "교재 메모: 통증이 있으면 멈추고, 호흡을 참지 않으며, 천천히 진행합니다.", materialUrl: "", on: true },
       { id: "L-c2-2", course: "c2", order: 2, title: "의자 요가와 체어워킹", instructor: "협회 교육위원", duration: "17분", url: "",
