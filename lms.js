@@ -284,6 +284,8 @@
         summary: "구장 안전 수칙, 응급상황 대처, 수업 진행과 역할 분담을 배웁니다.", material: "교재 메모: 스윙 전 주변 확인 · 물·모자 준비 · 무리한 동작 금지.", materialUrl: "", on: true },
       { id: "L-c1-5", course: "c1", order: 5, title: "파크골프 1분 꿀팁·규정 9회차 — 공 찾는 시간은 3분! 예비공 없으면 실격", instructor: "조영덕 (파크골프지도사·심판 1급)", duration: "1분", url: "https://youtube.com/shorts/Lnrw8yaZviw",
         summary: "공 찾는 시간 3분, 예비공이 없어 경기 진행이 안 되면 경기 실격 — 제23조(분실 또는 OB의 공)를 조영덕·조하늘 대화로 정리합니다.", material: "교재 메모: 분실구 2벌타 · 분실 추정 지점 2클럽 이내 예비공 · 3분 이상 지연도 2벌타(부칙 14).", materialUrl: "https://news.w-love.co.kr/news/460/", on: true },
+      { id: "L-c1-6", course: "c1", order: 6, title: "파크골프 1분 꿀팁·규정 10회차 — 물웅덩이·수리지·배수구에 빠지면? 무벌타 구제!", instructor: "조영덕 (파크골프지도사·심판 1급)", duration: "1분", url: "https://youtube.com/shorts/mq8X0O-hizM",
+        summary: "수리지·캐주얼 워터·배수구·스프링 쿨러·예비 홀컵 위에 공이 놓이면 무벌타 구제 — 제22-2조 2항·제22-4조·제22-5조를 조영덕·조하늘 대화로 정리합니다.", material: "교재 메모: 경계선에서 깃대 보고 2클럽 이내 · 벙커 안 물웅덩이는 벙커 안에 · 2클럽 초과·홀컵 가깝게 놓으면 2벌타.", materialUrl: "https://news.w-love.co.kr/news/507/", on: true },
       { id: "L-c2-1", course: "c2", order: 1, title: "시니어 신체 특성과 운동 원칙", instructor: "협회 교육위원", duration: "15분", url: "",
         summary: "고령자의 근력·관절·균형 특성을 이해하고 강도와 속도를 조절하는 원칙을 배웁니다.", material: "교재 메모: 통증이 있으면 멈추고, 호흡을 참지 않으며, 천천히 진행합니다.", materialUrl: "", on: true },
       { id: "L-c2-2", course: "c2", order: 2, title: "의자 요가와 체어워킹", instructor: "협회 교육위원", duration: "17분", url: "",
