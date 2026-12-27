@@ -1228,3 +1228,11 @@ body.lms-modal-open { overflow: hidden; }
   body.lms-cert-print .lms-cert-sheet { max-width: none; padding: 0; background: #fff; }
   body.lms-cert-print .lcs-frame { min-height: 262mm; display: flex; flex-direction: column; justify-content: center; border: 3px double #12355b !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ── 카카오톡 채널 추가 (2026-12-27) — 우하단 세로 정렬: 카톡(맨아래) → 맨 위로 → 앱 설치 ── */
+body .kakao-channel-fab{right:18px}
+body .to-top{bottom:68px}
+body .footer-links a.kakao-foot-link{display:inline-flex;align-items:center;gap:4px;background:#FEE500;color:#191919!important;font-weight:800;padding:4px 12px;border-radius:999px;border:1px solid rgba(0,0,0,.08);text-decoration:none!important}
+body .footer-links a.kakao-foot-link:hover{filter:brightness(.95);color:#191919!important}
+@media (max-width:480px){body .kakao-channel-fab{right:18px;padding:11px 14px;font-size:13.5px}}
+@media print{.kakao-channel-fab{display:none!important}}

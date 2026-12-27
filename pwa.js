@@ -8,8 +8,8 @@
     accent: '#0e7c86',
     accent2: '#12355b',
     markLogo: 'assets/logo.svg',
-    /* 플로팅 '맨 위로'(to-top, 우하단 18px) 버튼 위로 띄움 */
-    bottom: 'calc(74px + env(safe-area-inset-bottom))',
+    /* 플로팅 '맨 위로'(to-top) + 카카오톡 채널 버튼 위로 띄움 (2026-12-27 카톡 버튼 추가) */
+    bottom: 'calc(124px + env(safe-area-inset-bottom))',
     liftOnMobile: false
   };
 
