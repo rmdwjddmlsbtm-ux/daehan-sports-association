@@ -292,6 +292,7 @@
     "intl.banner.s": "국내외 대학·기관·지부와 함께하는 국제교류를 협의합니다.",
     "pay.btn": "💳 수강 신청 · 카드결제 (한국JJ)",
     "pay.kicker": "수강 신청 · 카드결제 안내",
+    "pay.kickerTitle": "💳 수강 신청 · 카드결제 안내",
     "pay.notice": "자격과정 수강 신청 및 카드결제·평생교육이용권 결제는 협회 연계 교육기관 <strong>한국JJ인재개발진흥원</strong>에서 안전하게 진행됩니다.",
   },
   "en": {
@@ -875,6 +876,7 @@
     "intl.banner.s": "We coordinate international exchange with universities, institutions, and branches at home and abroad.",
     "pay.btn": "💳 Enroll · Card payment (Korea JJ)",
     "pay.kicker": "Enrollment & Card Payment",
+    "pay.kickerTitle": "💳 Enrollment & Card Payment",
     "pay.notice": "Enrollment for qualification courses, card payment and Lifelong Education Voucher payment are securely processed by the partner training institution <strong>Korea JJ Human Resources Development Institute</strong>.",
   },
   "vi": {
@@ -1458,6 +1460,7 @@
     "intl.banner.s": "Chúng tôi thảo luận giao lưu quốc tế cùng các trường đại học, tổ chức, chi hội trong và ngoài nước.",
     "pay.btn": "💳 Đăng ký học · Thanh toán thẻ (Korea JJ)",
     "pay.kicker": "Đăng ký học · Thanh toán thẻ",
+    "pay.kickerTitle": "💳 Đăng ký học · Thanh toán thẻ",
     "pay.notice": "Việc đăng ký học khóa chứng chỉ, thanh toán bằng thẻ và thanh toán bằng Phiếu giáo dục suốt đời được thực hiện an toàn tại cơ sở đào tạo liên kết <strong>Viện Phát triển Nhân lực Korea JJ</strong>.",
   },
   "th": {
@@ -2041,6 +2044,7 @@
     "intl.banner.s": "เราปรึกษาการแลกเปลี่ยนระหว่างประเทศร่วมกับมหาวิทยาลัย สถาบัน และสาขาทั้งในและต่างประเทศ",
     "pay.btn": "💳 สมัครเรียน · ชำระด้วยบัตร (Korea JJ)",
     "pay.kicker": "สมัครเรียน · ชำระด้วยบัตร",
+    "pay.kickerTitle": "💳 สมัครเรียน · ชำระด้วยบัตร",
     "pay.notice": "การสมัครเรียนหลักสูตรคุณวุฒิ การชำระด้วยบัตร และการชำระด้วยคูปองการศึกษาตลอดชีวิต ดำเนินการอย่างปลอดภัยโดยสถาบันการศึกษาที่เชื่อมโยง <strong>สถาบันพัฒนาทรัพยากรมนุษย์ Korea JJ</strong>",
   },
   "zh": {
@@ -2624,6 +2628,7 @@
     "intl.banner.s": "与国内外大学、机构、分部共同协商国际交流。",
     "pay.btn": "💳 课程报名 · 信用卡支付 (韩国JJ)",
     "pay.kicker": "报名 · 信用卡支付",
+    "pay.kickerTitle": "💳 报名 · 信用卡支付",
     "pay.notice": "资格课程报名、信用卡支付及终身教育券支付由协会联动教育机构<strong>韩国JJ人才开发振兴院</strong>安全办理。",
   },
   "ja": {
@@ -3207,6 +3212,7 @@
     "intl.banner.s": "国内外の大学・機関・支部とともに国際交流を協議します。",
     "pay.btn": "💳 受講申込・カード決済 (韓国JJ)",
     "pay.kicker": "受講申込・カード決済のご案内",
+    "pay.kickerTitle": "💳 受講申込・カード決済のご案内",
     "pay.notice": "資格講座のお申し込み、カード決済、生涯教育利用券による決済は、協会連携教育機関の<strong>韓国JJ人材開発振興院</strong>にて安全に手続きを行います。",
   }
 };
