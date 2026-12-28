@@ -259,6 +259,32 @@
   D.ko["lms.notDone"] = "학습 전"; D.en["lms.notDone"] = "Not yet"; D.vi["lms.notDone"] = "Chưa học"; D.th["lms.notDone"] = "ยังไม่เรียน"; D.zh["lms.notDone"] = "未学习"; D.ja["lms.notDone"] = "未学習";
   D.ko["lms.cert.allName"] = "온라인 강의실 전체 과정"; D.en["lms.cert.allName"] = "Online Classroom — All Courses"; D.vi["lms.cert.allName"] = "Toàn bộ lớp học trực tuyến"; D.th["lms.cert.allName"] = "ห้องเรียนออนไลน์ทั้งหลักสูตร"; D.zh["lms.cert.allName"] = "在线教室全课程"; D.ja["lms.cert.allName"] = "オンライン教室 全講座";
 
+  /* 한국JJ 수강 신청·카드결제 연결 문구 (2026-12-28) */
+  D.ko["lms.pay.title"] = "수강 신청 · 카드결제 (한국JJ)";
+  D.ko["lms.pay.btn"] = "💳 수강 신청 · 카드결제 (한국JJ)";
+  D.ko["lms.pay.allBtn"] = "💳 한국JJ 전체 강좌 보기";
+  D.ko["lms.pay.note"] = "자격과정 수강 신청 및 카드결제·평생교육이용권 결제는 협회 연계 교육기관 한국JJ인재개발진흥원에서 안전하게 진행됩니다.";
+  D.en["lms.pay.title"] = "Enrollment · Card payment (Korea JJ)";
+  D.en["lms.pay.btn"] = "💳 Enroll · Card payment (Korea JJ)";
+  D.en["lms.pay.allBtn"] = "💳 View all Korea JJ courses";
+  D.en["lms.pay.note"] = "Enrollment for qualification courses, card payment and Lifelong Education Voucher payment are securely processed by the partner training institution Korea JJ Human Resources Development Institute.";
+  D.vi["lms.pay.title"] = "Đăng ký học · Thanh toán thẻ (Korea JJ)";
+  D.vi["lms.pay.btn"] = "💳 Đăng ký học · Thanh toán thẻ (Korea JJ)";
+  D.vi["lms.pay.allBtn"] = "💳 Xem toàn bộ khóa học Korea JJ";
+  D.vi["lms.pay.note"] = "Việc đăng ký học khóa chứng chỉ, thanh toán bằng thẻ và thanh toán bằng Phiếu giáo dục suốt đời được thực hiện an toàn tại cơ sở đào tạo liên kết Viện Phát triển Nhân lực Korea JJ.";
+  D.th["lms.pay.title"] = "สมัครเรียน · ชำระด้วยบัตร (Korea JJ)";
+  D.th["lms.pay.btn"] = "💳 สมัครเรียน · ชำระด้วยบัตร (Korea JJ)";
+  D.th["lms.pay.allBtn"] = "💳 ดูหลักสูตร Korea JJ ทั้งหมด";
+  D.th["lms.pay.note"] = "การสมัครเรียนหลักสูตรคุณวุฒิ การชำระด้วยบัตร และการชำระด้วยคูปองการศึกษาตลอดชีวิต ดำเนินการอย่างปลอดภัยโดยสถาบันการศึกษาที่เชื่อมโยง สถาบันพัฒนาทรัพยากรมนุษย์ Korea JJ";
+  D.zh["lms.pay.title"] = "课程报名 · 信用卡支付（韩国JJ）";
+  D.zh["lms.pay.btn"] = "💳 课程报名 · 信用卡支付（韩国JJ）";
+  D.zh["lms.pay.allBtn"] = "💳 查看韩国JJ全部课程";
+  D.zh["lms.pay.note"] = "资格课程报名、信用卡支付及终身教育券支付由协会联动教育机构韩国JJ人才开发振兴院安全办理。";
+  D.ja["lms.pay.title"] = "受講申込・カード決済 (韓国JJ)";
+  D.ja["lms.pay.btn"] = "💳 受講申込・カード決済 (韓国JJ)";
+  D.ja["lms.pay.allBtn"] = "💳 韓国JJ 全講座を見る";
+  D.ja["lms.pay.note"] = "資格講座のお申し込み、カード決済、生涯教育利用券による決済は、協会連携教育機関の韓国JJ人材開発振興院にて安全に手続きを行います。";
+
   function t(k, vars) {
     var s = (D[lang()] && D[lang()][k]) || D.ko[k] || k;
     if (vars) Object.keys(vars).forEach(function (x) { s = s.replace(new RegExp("\\{" + x + "\\}", "g"), vars[x]); });
@@ -271,6 +297,14 @@
     { id: "c3", key: "lms.course.c3" },
     { id: "c4", key: "lms.course.c4" }
   ];
+
+  /* 한국JJ인재개발진흥원(협회 연계 교육기관) 수강 신청·카드결제 연결
+   * 2026-12-28 실측 확인: /course-detail/?course_id=4 파크골프지도사 1급(HTTP 200)
+   *   c2 → course_id=20 시니어건강운동지도사, c4 → course_id=30 K푸드 문화지도사
+   *   c3(명상·호흡 힐링)은 한국JJ에 같은 과정이 없어 전체 강좌 목록(/course/)으로 연결 */
+  var JJ_BASE = "https://한국jj인재개발진흥원.com";
+  var JJ_COURSE = { c1: "/course-detail/?course_id=4", c2: "/course-detail/?course_id=20", c3: "", c4: "/course-detail/?course_id=30" };
+  function jjUrl(cid) { return JJ_BASE + (JJ_COURSE[cid] || "/course/"); }
 
   function defaults() {
     return [
@@ -401,6 +435,13 @@
             '<span class="lcc-meta">' + dn + '/' + cl.length + ' · ' + cp + '%</span>' +
             '<span class="lms-bar lms-bar--sm"><i style="width:' + cp + '%"></i></span></button>';
         }).join('') +
+      '</div>' +
+      '<div class="lms-pay" role="note">' +
+        '<div class="lms-pay-copy">' +
+          '<strong>💳 ' + esc(t("lms.pay.title")) + '</strong>' +
+          '<p>' + esc(t("lms.pay.note")) + '</p>' +
+        '</div>' +
+        '<a class="btn btn-jjpay btn-sm" href="' + esc(jjUrl(sel.course)) + '" target="_blank" rel="noopener">' + esc(JJ_COURSE[sel.course] ? t("lms.pay.btn") : t("lms.pay.allBtn")) + '</a>' +
       '</div>' +
       '<div class="lms-grid">' +
         '<aside class="lms-side" aria-label="' + esc(t("lms.lessons")) + '">' +

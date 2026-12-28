@@ -1072,6 +1072,7 @@ html[lang="ko"] .brand-name, html[lang="zh-CN"] .brand-name, html[lang="ja"] .br
 .lms-bar--sm i { background: linear-gradient(90deg, var(--teal), #5bc0c8); }
 
 .lms-courses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.lms-pay { margin-top: 0; }
 .lms-course-chip { text-align: left; border: 1.5px solid var(--line); background: #fff; border-radius: 14px; padding: 11px 13px; display: flex; flex-direction: column; gap: 2px; transition: border-color .15s, box-shadow .15s, transform .15s; }
 .lms-course-chip:hover { border-color: var(--teal); transform: translateY(-1px); }
 .lms-course-chip.is-active { border-color: var(--navy); background: var(--navy); color: #fff; box-shadow: 0 10px 22px rgba(18, 53, 91, .22); }
@@ -1236,3 +1237,21 @@ body .footer-links a.kakao-foot-link{display:inline-flex;align-items:center;gap:
 body .footer-links a.kakao-foot-link:hover{filter:brightness(.95);color:#191919!important}
 @media (max-width:480px){body .kakao-channel-fab{right:18px;padding:11px 14px;font-size:13.5px}}
 @media print{.kakao-channel-fab{display:none!important}}
+
+/* ── 한국JJ 수강 신청·카드결제 연결 (2026-12-28) ── */
+.btn-jjpay{background:linear-gradient(135deg,#0b6a72,#0f8a94);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(11,106,114,.28)}
+.btn-jjpay:hover{background:linear-gradient(135deg,#0d7c86,#13a2ad);color:#fff}
+.hero .btn-jjpay{border-color:rgba(255,255,255,.55);box-shadow:0 10px 26px rgba(8,45,52,.45)}
+.jjpay-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin:0 0 22px;padding:16px 20px;border-radius:16px;background:linear-gradient(135deg,#eefafb,#f4f9ff);border:1.5px solid #9fd6dc;box-shadow:0 6px 18px rgba(11,106,114,.08)}
+.jjpay-box-copy{flex:1 1 360px;min-width:0}
+.jjpay-kicker{display:block;font-size:.82rem;font-weight:800;color:#0b5f67;letter-spacing:.01em;margin-bottom:4px}
+.jjpay-box-copy p{font-size:.92rem;color:#274257;line-height:1.6;margin:0}
+.jjpay-box-actions{display:flex;flex-wrap:wrap;gap:8px}
+.jjpay-box-actions .btn{padding:11px 18px;font-size:.9rem}
+.qual-card .qual-pay{margin-top:auto;align-self:flex-start;padding:8px 13px;font-size:.8rem;border-radius:999px}
+.jjpay-note{margin-top:12px;font-size:.82rem;color:var(--muted);line-height:1.6}
+.lms-pay{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:0 0 16px;padding:13px 16px;border-radius:14px;background:linear-gradient(135deg,#eefafb,#f4f9ff);border:1.5px solid #9fd6dc}
+.lms-pay strong{display:block;font-size:.86rem;color:#0b5f67}
+.lms-pay p{margin:3px 0 0;font-size:.8rem;color:#33465a;line-height:1.55}
+.lms-pay .btn{padding:10px 16px;font-size:.86rem;white-space:nowrap}
+@media (max-width:640px){.jjpay-box{padding:14px 16px}.jjpay-box-actions,.lms-pay .btn{width:100%}.jjpay-box-actions .btn{flex:1 1 100%}}

@@ -1,7 +1,7 @@
 /* 대한스포츠문화교육협회 서비스워커 — 홈 화면 앱(PWA)용 오프라인 대비
    전략: 모든 요청은 network-first (항상 최신 페이지를 먼저 받고, 실패할 때만 캐시 → offline.html) */
 const CACHE_PREFIX = 'daehan-sports-pwa-';
-const CACHE_NAME = CACHE_PREFIX + 'v1';
+const CACHE_NAME = CACHE_PREFIX + 'v2';
 
 const scopeUrl = (path) => new URL(path, self.registration.scope).href;
 
