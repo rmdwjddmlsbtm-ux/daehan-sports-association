@@ -82,7 +82,9 @@
       '</div>';
 
     var main = document.getElementById('main') || document.querySelector('main');
+    var bar = document.getElementById('jj-family-bar');
     if (main && main.parentNode) main.parentNode.insertBefore(ribbon, main);
+    else if (bar && bar.parentNode) bar.parentNode.insertBefore(ribbon, bar.nextSibling);
     else document.body.insertBefore(ribbon, document.body.firstChild);
     document.body.appendChild(modal);
 
@@ -111,9 +113,11 @@
     });
 
     if (autoShow) {
+      var path = location.pathname;
+      var isHome = (path === '/' || path === '' || /\/index\.html$/.test(path));
       var seen = false;
       try { seen = sessionStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
-      if (!seen) setTimeout(open, 900);
+      if (isHome && !seen) setTimeout(open, 900);
     }
   }
 
