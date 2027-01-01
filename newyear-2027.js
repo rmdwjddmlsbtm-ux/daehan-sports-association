@@ -1,6 +1,6 @@
 /* 2027 정미년(丁未年) 조영덕 신년인사 카드 — 상단 인사 배너 + 접이식 모달 카드
-   사용법: <script src="newyear-2027.js?v=20270101" data-img="images/newyear-2027-card.jpg" data-auto="1" defer></script>
-   (data-auto="1"은 메인 페이지에만 — 방문 세션 첫 1회 자동 표시, 닫으면 그 세션 동안 다시 뜨지 않음) */
+   사용법: <script src="newyear-2027.js?v=20270101" data-img="images/newyear-2027-card.jpg" defer></script>
+   (메인 페이지에서 방문 세션 첫 1회 자동 표시, 닫으면 그 세션 동안 다시 뜨지 않음. 자동 표시를 끄려면 data-auto="0") */
 (function () {
   'use strict';
   if (window.__ny27Loaded) return;
@@ -12,7 +12,7 @@
   var imgUrl;
   try { imgUrl = base ? new URL(rawImg, base).href : rawImg; } catch (e) { imgUrl = rawImg; }
   var smallUrl = imgUrl.replace(/\.jpg(\?.*)?$/i, '-s.jpg$1');
-  var autoShow = !!(s && s.getAttribute('data-auto') === '1');
+  var autoShow = !(s && s.getAttribute('data-auto') === '0');
   var JJ_URL = 'https://xn--jj-xu1im7bd43bzvos7a5l04n158a8xe.com/';
   var SEEN_KEY = 'ny27_seen';
 
